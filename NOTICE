@@ -1,0 +1,8 @@
+This project includes code from Auto-AVSR (https://github.com/mpc001/auto_avsr),
+Copyright 2023 Imperial College London (Pingchuan Ma), licensed under Apache-2.0
+(see LICENSE-auto_avsr):
+  - espnet/   (Conformer encoder, Transformer decoder, CTC, beam search)
+  - spm/unigram/  (sentencepiece vocabulary)
+  - the normalisation constants and time-masking idea in bavsr/data.py
+The pretrained weights (vsr_trlrs3vox2_base.pth) are Auto-AVSR's and are not included.
+The blur degradations, blur-consistency fine-tuning, evaluation protocol and scripts are new.
